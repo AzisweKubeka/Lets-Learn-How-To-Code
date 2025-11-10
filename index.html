@@ -3,201 +3,275 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Interactive Coding Tutorial - By Aziswe Kubeka</title>
+<title>Learn How to Code - By Aziswe Kubeka</title>
 <style>
-  body { font-family: Arial, sans-serif; margin: 0; background: #1e1e2f; color: #fff; }
-  header { background: #4a90e2; padding: 20px; text-align: center; font-size: 28px; font-weight: bold; }
-  main { max-width: 1000px; margin: 20px auto; padding: 20px; background: #2a2a3d; border-radius: 12px; }
-  section { margin-bottom: 40px; }
-  h2 { color: #ffd166; }
-  textarea { width: 100%; height: 150px; background: #111; color: #fff; border: none; border-radius: 8px; padding: 10px; font-family: monospace; font-size: 14px; }
-  button { margin-top: 8px; padding: 8px 12px; border-radius: 8px; border: none; background: #6ad1ff; color: #022; cursor: pointer; font-weight: bold; }
-  iframe { width: 100%; height: 300px; border: 2px solid #6ad1ff; border-radius: 8px; margin-top: 12px; background: #fff; }
-  footer { text-align: center; padding: 40px; font-size: 36px; font-weight: bold; color: #ffd166; letter-spacing: 2px; }
-</style>
-</head>
-<body>
-
-<header>Interactive Coding Tutorial</header>
-
-<main>
-  <section>
-    <h2>Lesson 1: HTML Basics</h2>
-    <p>Type your HTML code below and click "Run Code":</p>
-    <textarea id="htmlCode">&lt;h1&gt;Hello World!&lt;/h1&gt;
-&lt;p&gt;This is an interactive tutorial.&lt;/p&gt;</textarea>
-    <button onclick="runHTML()">Run Code</button>
-    <iframe id="htmlPreview"></iframe>
-  </section>
-
-  <section>
-    <h2>Lesson 2: CSS Basics</h2>
-    <p>Type CSS below and click "Apply CSS":</p>
-    <textarea id="cssCode">h1 { color: #ffd166; }
-p { color: #6ad1ff; }</textarea>
-    <button onclick="runCSS()">Apply CSS</button>
-    <iframe id="cssPreview"></iframe>
-  </section>
-
-  <section>
-    <h2>Lesson 3: JavaScript Basics</h2>
-    <p>Type JavaScript below and click "Run JS":</p>
-    <textarea id="jsCode">function greet() {
-  alert("Hello from Aziswe's tutorial!");
-}
-greet();</textarea>
-    <button onclick="runJS()">Run JS</button>
-    <iframe id="jsPreview"></iframe>
-  </section>
-</main>
-
-<footer>By Aziswe Kubeka</footer>
-
-<script>
-function runHTML(){
-  const code = document.getElementById('htmlCode').value;
-  const iframe = document.getElementById('htmlPreview');
-  iframe.srcdoc = code;
-}
-
-function runCSS(){
-  const css = document.getElementById('cssCode').value;
-  const iframe = document.getElementById('cssPreview');
-  iframe.srcdoc = `<html><head><style>${css}</style></head><body><h1>Hello World!</h1><p>This is styled with CSS!</p></body></html>`;
-}
-
-function runJS(){
-  const js = document.getElementById('jsCode').value;
-  const iframe = document.getElementById('jsPreview');
-  iframe.srcdoc = `<script>${js}<\/script>`;
-}
-</script>
-
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Learn to Code - By Aziswe Kubeka</title>
-<style>
-  body { font-family: Arial, sans-serif; background: #f5f5f5; margin: 0; padding: 0; line-height: 1.6; color: #222; }
-  header { background: #4a90e2; color: #fff; padding: 20px; text-align: center; font-size: 28px; font-weight: bold; }
-  main { max-width: 1000px; margin: 20px auto; padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.1); }
-  section { margin-bottom: 40px; }
-  h2 { color: #4a90e2; }
-  pre { background: #f0f0f0; padding: 12px; border-radius: 8px; overflow-x: auto; }
-  ul { margin-top: 8px; }
-  footer { background: #222; color: #ffd166; padding: 40px; text-align: center; font-size: 36px; font-weight: bold; letter-spacing: 2px; }
-</style>
-</head>
-<body>
-
-<header>Learn to Code Step by Step in VS Code</header>
-
-<main>
-  <section>
-    <h2>Step 1: Install VS Code</h2>
-    <p>Download Visual Studio Code from <a href="https://code.visualstudio.com/" target="_blank">code.visualstudio.com</a> and install it. VS Code is a free, powerful editor used by developers worldwide.</p>
-  </section>
-
-  <section>
-    <h2>Step 2: Learn HTML & CSS</h2>
-    <p>HTML is the structure of webpages. CSS adds styling.</p>
-    <pre>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;head&gt;
-  &lt;style&gt;
-    h1 { color: blue; }
-  &lt;/style&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;h1&gt;Hello World!&lt;/h1&gt;
-  &lt;p&gt;This is a paragraph.&lt;/p&gt;
-&lt;/body&gt;
-&lt;/html&gt;</pre>
-    <ul>
-      <li>Create a new file: <strong>index.html</strong></li>
-      <li>Write the code above and save.</li>
-      <li>Open in a browser to see your first webpage.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>Step 3: Learn JavaScript</h2>
-    <p>JavaScript makes your webpage interactive.</p>
-    <pre>&lt;!DOCTYPE html&gt;
-&lt;html&gt;
-&lt;body&gt;
-  &lt;h1&gt;Click the button&lt;/h1&gt;
-  &lt;button onclick="sayHello()"&gt;Click Me&lt;/button&gt;
-
-  &lt;script&gt;
-    function sayHello() {
-      alert("Hello, world!");
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #d3d3d3; /* grey background */
+        margin: 0;
+        padding: 0;
+        line-height: 1.6;
     }
-  &lt;/script&gt;
-&lt;/body&gt;
-&lt;/html&gt;</pre>
-  </section>
+    header {
+        background-color: #ffffff;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+    }
+    h1, h2, h3 {
+        color: black; /* all headings black */
+    }
+    main {
+        max-width: 1000px;
+        margin: 20px auto;
+        padding: 20px;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    pre {
+        background-color: #eee;
+        padding: 10px;
+        border-left: 5px solid #ff0000;
+        overflow-x: auto;
+    }
+    code {
+        font-family: "Courier New", Courier, monospace;
+    }
+    .example {
+        background-color: #f9f9f9;
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin: 15px 0;
+    }
+    .run-button {
+        margin-top: 5px;
+        padding: 5px 10px;
+        background-color: #ff0000;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+    .tip {
+        background-color: #e7f3fe;
+        border-left: 5px solid #2196F3;
+        padding: 10px;
+        margin: 10px 0;
+    }
+    #html-output, #js-output, #css-output {
+        background-color: #ddd;
+        padding: 10px;
+        margin-top: 10px;
+    }
+    a {
+        color: #ff0000;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    footer {
+        background-color: black;
+        color: yellow;
+        font-size: 28px;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 40px;
+    }
+</style>
+</head>
+<body>
 
-  <section>
-    <h2>Step 4: Learn Python</h2>
-    <p>Python is great for beginners and widely used in data science, web dev, and automation.</p>
-    <pre># Create a file named hello.py
-print("Hello World!")
+<header>
+    <h1>Learn How to Code</h1>
+</header>
 
-# Run in VS Code terminal:
-# python hello.py
-</pre>
-  </section>
+<main>
+    <!-- SECTION 1: INTRODUCTION -->
+    <section>
+        <h2>Introduction to Coding</h2>
+        <p>Coding is the process of writing instructions that tell a computer what to do. These instructions are written in programming languages. Learning to code helps you:</p>
+        <ul>
+            <li>Create websites, apps, and games</li>
+            <li>Automate tasks and save time</li>
+            <li>Build solutions for real-world problems</li>
+            <li>Express creativity and innovation</li>
+            <li>Start a career in technology</li>
+        </ul>
+        <div class="tip"><strong>Tip:</strong> Coding is like giving instructions to a robot. The clearer your instructions, the better the results!</div>
+    </section>
 
-  <section>
-    <h2>Step 5: Learn C++</h2>
-    <p>C++ is a powerful language for games, apps, and system software.</p>
-    <pre>#include &lt;iostream&gt;
+    <!-- SECTION 2: WHY CODING IS IMPORTANT -->
+    <section>
+        <h2>Why Learning to Code Can Change Lives</h2>
+        <p>Learning to code can have a big impact on your life and the lives of others:</p>
+        <ul>
+            <li><strong>Job opportunities:</strong> Many high-paying jobs require coding skills.</li>
+            <li><strong>Problem-solving:</strong> You can create apps or websites that help your community.</li>
+            <li><strong>Innovation:</strong> Coding allows you to invent new tools, games, or software.</li>
+            <li><strong>Empowerment:</strong> You can build technology instead of just consuming it.</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 3: BASIC CODING CONCEPTS -->
+    <section>
+        <h2>Basic Concepts of Coding</h2>
+        <ul>
+            <li><strong>Variables:</strong> Store information like your name, age, or scores in a game.</li>
+            <li><strong>Data Types:</strong> Text (strings), numbers (integers), true/false (boolean).</li>
+            <li><strong>Functions:</strong> Blocks of code that perform tasks.</li>
+            <li><strong>Conditionals:</strong> Make decisions using if/else statements.</li>
+            <li><strong>Loops:</strong> Repeat tasks multiple times automatically.</li>
+        </ul>
+    </section>
+
+    <!-- SECTION 4: HTML EXAMPLE -->
+    <section>
+        <h2>HTML Example</h2>
+        <p>HTML creates the structure of a webpage. Example:</p>
+        <div class="example">
+            <pre><code>&lt;h1&gt;Hello, World!&lt;/h1&gt;
+&lt;p&gt;This is my first web page.&lt;/p&gt;</code></pre>
+            <button class="run-button" onclick="runHTML()">Run HTML</button>
+            <div id="html-output"></div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: CSS EXAMPLE -->
+    <section>
+        <h2>CSS Example</h2>
+        <p>CSS is used to style your webpage. Example:</p>
+        <div class="example">
+            <pre><code>h1 {
+  color: blue;
+  text-align: center;
+}
+p {
+  font-size: 16px;
+  color: green;
+}</code></pre>
+            <button class="run-button" onclick="runCSS()">Run CSS</button>
+            <div id="css-output"><h1>Sample Heading</h1><p>Sample paragraph styled by CSS.</p></div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: JAVASCRIPT EXAMPLE -->
+    <section>
+        <h2>JavaScript Example</h2>
+        <p>JavaScript makes your page interactive:</p>
+        <div class="example">
+            <pre><code>function greet() {
+  alert("Hello! Welcome to coding!");
+}</code></pre>
+            <button class="run-button" onclick="greet()">Run JS</button>
+        </div>
+    </section>
+
+    <!-- SECTION 7: PYTHON EXAMPLE -->
+    <section>
+        <h2>Python Example</h2>
+        <p>Python is beginner-friendly and used in AI, data science, and automation:</p>
+        <div class="example">
+            <pre><code># Python Example
+name = "Aziswe"
+age = 13
+print("Name:", name)
+print("Age:", age)</code></pre>
+        </div>
+    </section>
+
+    <!-- SECTION 8: C++ EXAMPLE -->
+    <section>
+        <h2>C++ Example</h2>
+        <p>C++ is used for software and games that need high performance:</p>
+        <div class="example">
+            <pre><code>#include &lt;iostream&gt;
 using namespace std;
 
 int main() {
-    cout &lt;&lt; "Hello World!" &lt;&lt; endl;
+    cout &lt;&lt; "Hello, C++!" &lt;&lt; endl;
     return 0;
-}
-</pre>
-    <ul>
-      <li>Save as <strong>main.cpp</strong></li>
-      <li>Compile in terminal: <strong>g++ main.cpp -o main</strong></li>
-      <li>Run: <strong>./main</strong> (Linux/Mac) or <strong>main.exe</strong> (Windows)</li>
-    </ul>
-  </section>
+}</code></pre>
+        </div>
+    </section>
 
-  <section>
-    <h2>Step 6: Learn Java</h2>
-    <pre>public class HelloWorld {
-    public static void main(String[] args) {
-        System.out.println("Hello, world!");
-    }
-}
+    <!-- SECTION 9: VISUAL STUDIO CODE -->
+    <section>
+        <h2>Using Visual Studio Code (VS Code)</h2>
+        <p>Visual Studio Code (VS Code) is a free, powerful, and beginner-friendly code editor. You can download it here:</p>
+        <p><a href="https://code.visualstudio.com/" target="_blank">Download Visual Studio Code</a></p>
+        <h3>Step-by-Step Guide to Use VS Code:</h3>
+        <ol>
+            <li><strong>Install VS Code:</strong> Download from the official website and install it following the instructions.</li>
+            <li><strong>Open VS Code:</strong> Launch the program.</li>
+            <li><strong>Create a new project folder:</strong> Click on "File → Open Folder" and select a folder where all your code files will be stored.</li>
+            <li><strong>Create a new file:</strong> Click "File → New File".</li>
+            <li><strong>Save the file:</strong> 
+                <ul>
+                    <li>HTML: Save as <strong>filename.html</strong> (e.g., index.html)</li>
+                    <li>CSS: Save as <strong>filename.css</strong> (e.g., style.css)</li>
+                    <li>JavaScript: Save as <strong>filename.js</strong> (e.g., script.js)</li>
+                    <li>Python: Save as <strong>filename.py</strong> (e.g., program.py)</li>
+                    <li>C++: Save as <strong>filename.cpp</strong> (e.g., main.cpp)</li>
+                </ul>
+            </li>
+            <li><strong>Install extensions:</strong> Click on the Extensions icon (left sidebar) and search:
+                <ul>
+                    <li>Live Server → for HTML preview</li>
+                    <li>Python → for Python syntax and running</li>
+                    <li>C/C++ → for C++ support</li>
+                </ul>
+            </li>
+            <li><strong>Open the terminal:</strong> Click "Terminal → New Terminal" to run code directly inside VS Code.</li>
+            <li><strong>Run HTML:</strong> Right-click the HTML file → "Open with Live Server" to see your webpage live.</li>
+            <li><strong>Run JavaScript:</strong> JS runs inside the browser (included in your HTML). Use Live Server to see results.</li>
+            <li><strong>Run Python:</strong> Type <code>python filename.py</code> in the terminal.</li>
+            <li><strong>Run C++:</strong> Compile with <code>g++ filename.cpp -o output</code> then run <code>./output</code> in terminal.</li>
+        </ol>
+        <div class="tip"><strong>Tip:</strong> Always save your files with the correct extension. This ensures VS Code recognizes the language and provides helpful features like syntax highlighting and error checking.</div>
+    </section>
 
-# Save as HelloWorld.java
-# Compile: javac HelloWorld.java
-# Run: java HelloWorld
-</pre>
-  </section>
+    <!-- SECTION 10: CODING TIPS -->
+    <section>
+        <h2>Coding Tips for Beginners</h2>
+        <ul>
+            <li>Start small: Build simple projects first.</li>
+            <li>Practice daily: The more you code, the better you get.</li>
+            <li>Read documentation: Learn how libraries and functions work.</li>
+            <li>Join communities: Ask questions and learn from others.</li>
+            <li>Build real projects: Even small apps make a big difference in learning.</li>
+        </ul>
+    </section>
 
-  <section>
-    <h2>Step 7: Practice and Projects</h2>
-    <ul>
-      <li>Create small projects in VS Code.</li>
-      <li>Experiment with HTML/CSS/JS to make a webpage.</li>
-      <li>Build a calculator or simple game in Python.</li>
-      <li>Try a command-line app in C++ or Java.</li>
-      <li>Push your projects to GitHub to track progress.</li>
-    </ul>
-  </section>
+    <!-- SECTION 11: FINAL WORDS -->
+    <section>
+        <h2>Final Words</h2>
+        <p>Coding can truly change lives. By learning to code, you can create solutions, help communities, and start a career in technology. Remember: <strong>practice, curiosity, and persistence</strong> are key!</p>
+    </section>
 </main>
 
-<footer>By Aziswe Kubeka</footer>
+<footer>
+    By Aziswe Kubeka
+</footer>
+
+<script>
+// HTML run button
+function runHTML() {
+    const htmlCode = "<h1>Hello, World!</h1><p>This is my first web page.</p>";
+    document.getElementById("html-output").innerHTML = htmlCode;
+}
+
+// CSS run button
+function runCSS() {
+    const htmlCode = "<h1>Sample Heading</h1><p>Sample paragraph styled by CSS.</p>";
+    document.getElementById("css-output").innerHTML = htmlCode;
+}
+
+// JS greet button
+function greet() {
+    alert("Hello! Welcome to coding!");
+}
+</script>
 
 </body>
 </html>
